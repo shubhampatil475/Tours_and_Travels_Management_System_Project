@@ -1,0 +1,100 @@
+@charset "ISO-8859-1";
+body
+{
+	    background-size: cover; 
+    height: 300px;
+	background:darkgray;
+
+}
+
+.boxdiv
+{
+	border-radius: 5px;
+	height: 470px;
+	width: 360px;
+	background-color: transparent;
+	margin: 60px 200px 200px 500px;
+	border-style: solid;
+	border-color: black;
+	border-width: 0px;
+	padding: 20px 20px 20px 20px;
+	
+	background-color: white;
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	box-shadow:2px 2px 2px 2px whitesmoke;
+	
+}
+.navbar{
+	width: 100%;
+	height: 100px;
+	background-color:whitesmoke;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	color: #000;
+	margin-right: 400px;
+}
+.menu
+{
+	margin-right: 300px;
+	font-size: 30px;
+}
+
+.textbox
+{
+	height: 35px;
+	width: 250px;
+	margin: 5px 0 0 25px;
+	border-style: solid;
+  border-color: silver;
+
+	border-width: 1px;
+	border-radius: 5px;
+}
+h2
+{
+	margin-left: 20px;
+	font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+	color: blue;
+	text-shadow: 20px 20px silver;
+	font-weight: bold;
+}
+.lableclass
+{
+	
+	margin-left:25px;
+	font-size: 18px;
+	font-family: 'Times New Roman', Times, serif;
+	
+}
+.buttonclass{
+		height: 35px;
+	width: 250px;
+	margin: 5px 0 0 25px;
+	background-color:lightpink;
+	border: none;
+	border-radius: 5px;
+		box-shadow:3px 3px 3px 3px whitesmoke;
+}
+
+.buttonclass2
+{
+	height: 35px;
+	width: 250px;
+	margin: 5px 0 0 25px;
+	background-color: orange;
+	border: none;
+		border-radius: 5px;
+		box-shadow: 5px 5px whitesmoke;
+}
+.demo
+{
+	margin-left:55px;
+	font-size: 15px;
+}
+.img
+{
+	margin-right: 220px;
+}
+
+

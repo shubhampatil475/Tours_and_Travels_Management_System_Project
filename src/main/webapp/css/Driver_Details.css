@@ -1,0 +1,86 @@
+@charset "ISO-8859-1";
+
+.whitediv
+{
+	height: 565px;
+	width: 1000px;
+	
+	margin-left: 200px;
+	margin-top: 40px;
+	border-radius: 20px;
+    background-image: url("images/img11.jpg");
+    background-size: cover ;
+
+}
+h1
+{
+	margin-left: 300px;
+	font-size: 60px;
+	color: yellow;
+}
+.box1
+{
+	height: 80px;
+	width: 1000px;
+	border-top-left-radius: 20px;
+	border-top-right-radius: 20px;
+	background-color: black;
+}
+.lab{
+	font-size: 20px;
+	margin-left: 35px;
+	color: white;
+	
+}
+.textbox2
+{
+	height: 25px;
+	width: 200px;
+	margin-left: -20px;
+}
+.button
+{
+		text-decoration: none;
+	color: red;
+	font-weight: bold;
+	font-size: 18px;
+	border-radius: 30px;
+	padding: 12px 30px;
+	background-color: #fff;
+	width: 180px;
+	margin-top: 10px;
+	margin-left: 150px;
+}
+.button:hover{
+    	background-color: #000;
+
+	letter-spacing: 3px;
+	transition: 0.6s;
+	width: 200px;
+}
+.button1
+{
+	text-decoration: none;
+	color: red;
+	font-weight: bold;
+	font-size: 18px;
+	border-radius: 30px;
+	padding: 12px 30px;
+	background-color: #fff;
+	width: 180px;
+	margin-top: 10px;
+	margin-left: 100px;
+
+
+
+}
+.button1:hover
+{
+	
+	background-color: black;
+	letter-spacing: 3px;
+	transition: 0.6s;
+	width: 200px;
+	
+	
+}

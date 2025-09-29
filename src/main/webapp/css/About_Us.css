@@ -1,0 +1,92 @@
+@charset "ISO-8859-1";
+
+body
+{
+	background-color: black;
+	 background-image: url("image/tech-black-background-with-contrast-yellow-stripes_71775-1227.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;	
+
+}
+label.lab
+{
+	color:white;
+	margin-top:20px;
+	margin-left:700px;
+	width:900px;
+}
+.box1
+{
+	
+	margin-left:155px;
+	margin-top:25px;
+	height:360px;
+	width:560px;
+	background-color:white;;
+	background-image: url("image/homepage.webp");
+	background-size: cover;
+	color: white;
+	background-repeat: no-repeat;
+	 padding: 8px;
+    border-radius: 6px;
+}
+h1
+{
+	color:red;
+	font-weight: bold;
+	text-align:center;
+	font-size:18px;
+	margin-top:90px;
+}
+h2
+{
+	color:white;
+	font-weight: bold;
+	text-align:center;
+	
+}
+h3
+{
+	color:blue;
+	font-weight: bold;
+	margin-left:862px;
+}
+nav
+{
+	background: white;
+	height:80px;
+	width:100%;
+	
+	
+}
+label.logo
+{
+	color: black;
+	font-size:35px;
+	line-height:80px;
+	font-weight:bold;
+	margin-left:20px;
+	
+}
+nav ul
+{
+	float:right;
+	margin-right:1px;
+	margin-top: 5px;
+	
+	
+}
+nav ul li
+{
+	display:inline-block;
+	line-height:80px;
+	margin: 10px;
+	
+}
+nav ul li a
+{
+	color: black;
+	font-size:17px;
+	text-transform:uppercase;
+	margin-right: 40px;
+}

@@ -1,0 +1,18 @@
+this._s=this._s||{};(function(_){var window=this;
+try{
+_.nrb=function(a){this.Pn=a};
+}catch(e){_._DumpException(e)}
+try{
+var orb=function(a){_.Wn.call(this,a.Ka);var b=this;this.window=a.service.window.get();this.wa=this.Pn();this.oa=window.orientation;this.ka=function(){var c=b.Pn(),d=b.oGb()&&90===Math.abs(window.orientation)&&b.oa===-1*window.orientation;b.oa=window.orientation;if(c!==b.wa||d){b.wa=c;d=_.cb(b.Ne);for(var e=d.next();!e.done;e=d.next()){e=e.value;var f=new _.nrb(c);try{e(f)}catch(g){_.ca(g)}}}};this.Ne=new Set;this.window.addEventListener("resize",this.ka);this.oGb()&&this.window.addEventListener("orientationchange",
+this.ka)};_.F(orb,_.Wn);orb.nb=_.Wn.nb;orb.Ga=function(){return{service:{window:_.Xn}}};orb.prototype.addListener=function(a){this.Ne.add(a)};orb.prototype.removeListener=function(a){this.Ne.delete(a)};
+orb.prototype.Pn=function(){if(prb()){var a=_.Bl(this.window);a=new _.gl(a.width,Math.round(a.width*this.window.innerHeight/this.window.innerWidth))}else a=this.Wb()||(_.ja()?prb():this.window.visualViewport)?_.Bl(this.window):new _.gl(this.window.innerWidth,this.window.innerHeight);return a.height<a.width};orb.prototype.destroy=function(){this.window.removeEventListener("resize",this.ka);this.window.removeEventListener("orientationchange",this.ka)};var prb=function(){return _.ja()&&_.Xe.oJ()&&!navigator.userAgent.includes("GSA")};
+orb.prototype.Wb=function(){return _.qrb};orb.prototype.oGb=function(){return"orientation"in window};_.qrb=!1;_.Yn(_.XTa,orb);
+_.qrb=!0;
+}catch(e){_._DumpException(e)}
+try{
+_.x("aLUfP");
+
+_.y();
+}catch(e){_._DumpException(e)}
+})(this._s);
+// Google Inc.
